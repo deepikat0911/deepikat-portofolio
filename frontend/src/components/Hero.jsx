@@ -47,8 +47,7 @@ export default function Hero() {
         <span className="eyebrow"><span className="status-dot"/> Welcome to my portfolio</span>
         <h1>Deepika <span>T</span><i>✦</i></h1>
         <h2><em>Full Stack Developer</em></h2>
-        <p className="hero-tagline">Computer Science Engineering(Data Science) student<span>✧</span></p>
-        <p className="hero-tagline">Turning ideas into innovative solutions ... <span>✧</span></p>
+        <p className="hero-tagline">Developing responsive web applications using modern frontend and backend technologies. Passionate about building practical solutions and continuously improving technical skills.<span>✧</span></p>
         <div className="hero-actions"><a className="button-primary" href="#projects">Explore my work <ArrowUpRight size={17}/></a><button className="button-ghost" onClick={resume}><ArrowDown size={16}/> Resume</button></div>
         <p className="hero-note" role="status">{note}</p>
         <div className="social-links"><a href={me.github} target="_blank" rel="noreferrer" aria-label="GitHub"><Github/></a><a href={me.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn"><Linkedin/></a><a href={`mailto:${me.email}`} aria-label="Email"><Mail/></a></div>
