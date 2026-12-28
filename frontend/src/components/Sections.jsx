@@ -1,6 +1,17 @@
 import { useEffect, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
-import { ArrowUpRight, Award, Briefcase, Code2, GraduationCap, MapPin, Rocket, Sparkles, Trophy } from 'lucide-react';
+import {
+  ArrowUpRight,
+  Award,
+  Briefcase,
+  Code2,
+  GraduationCap,
+  Mail,
+  MapPin,
+  Rocket,
+  Sparkles,
+  Trophy
+} from 'lucide-react';
 import { FaGithub, FaLinkedin } from 'react-icons/fa6';
 import { me, projects, certs } from '../data';
 import Modal from './Modal';
