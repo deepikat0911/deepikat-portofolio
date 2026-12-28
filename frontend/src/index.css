@@ -283,12 +283,12 @@ h1,h2,h3,h4 {
 .hero-layout {
   position: relative;
   z-index: 1;
-  max-width: 1400px;
+  max-width: 1200px;
   margin: auto;
   display: grid;
-  grid-template-columns: 1fr 1fr 1.05fr;
+  grid-template-columns: 1.1fr 0.9fr;
   align-items: center;
-  gap: 28px;
+  gap: 45px;
 }
 
 .hero-copy {
