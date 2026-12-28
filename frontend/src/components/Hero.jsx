@@ -36,7 +36,7 @@ export default function Hero() {
     try {
       const response = await fetch('/resume.pdf', { method: 'HEAD' });
       if (!response.ok || !response.headers.get('content-type')?.includes('pdf')) return setNote('Resume PDF is not uploaded yet.');
-      const a = document.createElement('a'); a.href = '/resume.pdf'; a.download = 'Deepika_T_Resume.pdf'; a.click();
+      const a = document.createElement('a'); a.href = '/deepikat.resume.pdf'; a.download = 'Deepika_T_Resume.pdf'; a.click();
     } catch { setNote('Resume PDF is not available yet.'); }
   };
   return <section id="home" className="hero-section">
