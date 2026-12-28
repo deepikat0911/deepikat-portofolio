@@ -39,7 +39,7 @@ const skillGroups = [
   { name: 'Tools', items: ['Git', 'GitHub', 'VS Code', 'Postman', 'Vercel'] }
 ];
 export function Skills() {
-  return <Section id="skills" eyebrow="MY TOOLKIT" title="Skills & technologies" className="section-skills">
+  return <Section id="skills" eyebrow="MY TOOLKIT" title="Technologies & Skills" className="section-skills">
     <div className="skills-scene"><div className="skills-core"><Code2 size={36}/><span>TECH<br/>STACK</span></div><div className="skills-orbit orbit-one"/><div className="skills-orbit orbit-two"/>
       {['Java', 'Python', 'React', 'Node.js', 'Express.js', 'PostgreSQL', 'JavaScript', 'Git & GitHub'].map((name, i) => <motion.span key={name} className={`skill-float skill-${i}`} whileHover={{ scale: 1.12, z: 30, rotateX: 8, rotateY: -8 }}>{name}</motion.span>)}
     </div>
