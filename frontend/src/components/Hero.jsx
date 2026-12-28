@@ -45,7 +45,7 @@ export default function Hero() {
     <div className="hero-layout">
       <motion.div className="hero-copy" initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: .75, delay: .15 }}>
         <span className="eyebrow"><span className="status-dot"/> Welcome to my portfolio</span>
-        <h1>Deepika <span>T.</span><i>✦</i></h1>
+        <h1>Deepika <span>T</span><i>✦</i></h1>
         <h2><em>Full Stack Developer</em></h2>
         <p className="hero-tagline">Computer Science Engineering(Data Science) student<span>✧</span></p>
         <p className="hero-tagline">Turning ideas into innovative solutions ... <span>✧</span></p>
