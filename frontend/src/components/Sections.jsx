@@ -24,8 +24,8 @@ const ExternalLink = ({ href, children, primary = false }) => href ? <a classNam
 export function About() {
   return <Section id="about" eyebrow="A LITTLE INTRODUCTION" title="About me" className="section-about">
     <div className="about-grid"><div className="about-art"><div className="about-orbit"/><div className="about-icon"><GraduationCap size={76}/></div><span className="art-label">LEARN · BUILD · GROW</span></div>
-      <div className="about-copy"><p className="lead-copy">A curious developer who loves turning ideas into useful digital experiences.</p><p>I'm Deepika, a Computer Science and Engineering (Data Science) student pursuing my B.E. at AMC Engineering College, Bengaluru. I enjoy building real-world full-stack applications, exploring modern technologies, and solving problems through thoughtful design and clean code.</p>
-        <div className="about-facts"><span><GraduationCap/> AMC Engineering College</span><span><MapPin/> Bengaluru, India</span><span><Sparkles/> CGPA: 9.1 · Target: 9.5+</span></div>
+      <div className="about-copy"><p className="lead-copy">Full Stack Developer focused on building practical web applications.</p><p>I'm Deepika, a Computer Science and Engineering (Data Science) student pursuing my B.E. at AMC Engineering College, Bengaluru.  I develop responsive web applications using React.js and build backend solutions with Node.js, Express.js and PostgreSQL. Through hands-on projects, I have worked on API integration,database management and full-stack application development. I'm passionate about problem-solving and continuously improving my software development skills.</p>
+        <div className="about-facts"><span><GraduationCap/> AMC Engineering College</span><span><MapPin/> Bengaluru, India</span><span><Sparkles/> Current CGPA: 9.1 </span></div>
         <TagList items={['Full-stack development', 'Frontend development', 'Backend development', 'Problem-solving']}/>
       </div></div>
   </Section>;
