@@ -36,7 +36,7 @@ export default function Hero() {
     try {
       const response = await fetch('/resume.pdf', { method: 'HEAD' });
       if (!response.ok || !response.headers.get('content-type')?.includes('pdf')) return setNote('Resume PDF is not uploaded yet.');
-      const a = document.createElement('a'); a.href = '/deepikat.resume.pdf'; a.download = 'Deepika_T_Resume.pdf'; a.click();
+      const a = document.createElement('a'); a.href = '/resume.pdf'; a.download = 'Deepika_T_Resume.pdf'; a.click();
     } catch { setNote('Resume PDF is not available yet.'); }
   };
   return <section id="home" className="hero-section">
@@ -46,8 +46,9 @@ export default function Hero() {
       <motion.div className="hero-copy" initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: .75, delay: .15 }}>
         <span className="eyebrow"><span className="status-dot"/> Welcome to my portfolio</span>
         <h1>Deepika <span>T.</span><i>✦</i></h1>
-        <h2>Computer Science and Engineering<br/><em>(Data Science) Student</em></h2>
-        <p className="hero-tagline">Turning ideas into innovative solutions <span>✧</span></p>
+        <h2><em>Full Stack Developer</em></h2>
+        <p className="hero-tagline">Computer Science Engineering(Data Science) student<span>✧</span></p>
+        <p className="hero-tagline">Turning ideas into innovative solutions ... <span>✧</span></p>
         <div className="hero-actions"><a className="button-primary" href="#projects">Explore my work <ArrowUpRight size={17}/></a><button className="button-ghost" onClick={resume}><ArrowDown size={16}/> Resume</button></div>
         <p className="hero-note" role="status">{note}</p>
         <div className="social-links"><a href={me.github} target="_blank" rel="noreferrer" aria-label="GitHub"><Github/></a><a href={me.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn"><Linkedin/></a><a href={`mailto:${me.email}`} aria-label="Email"><Mail/></a></div>
@@ -59,7 +60,7 @@ export default function Hero() {
           <div className="portrait-halo"/><img src="/photo.webp" alt="Portrait of Deepika T." />
         </motion.div>
         <motion.div className="float-chip chip-code" animate={{ y: [0, -13, 0], rotate: [0, 4, 0] }} transition={{ duration: 5, repeat: Infinity }}><Code2/><span>Build with purpose</span></motion.div>
-        <motion.div className="float-chip chip-react" animate={{ y: [0, 12, 0], rotate: [0, -5, 0] }} transition={{ duration: 6, repeat: Infinity }}><span>✳</span> React</motion.div>
+        <motion.div className="float-chip chip-react" animate={{ y: [0, 12, 0], rotate: [0, -5, 0] }} transition={{ duration: 6, repeat: Infinity }}><span>✳</span> Developer</motion.div>
         <motion.div className="float-chip chip-idea" animate={{ y: [0, -9, 0] }} transition={{ duration: 4.5, repeat: Infinity }}>Dream<br/>Code<br/>Build ✦</motion.div>
       </div>
       <MiniTerminal />
