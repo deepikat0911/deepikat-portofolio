@@ -24,7 +24,7 @@ const ExternalLink = ({ href, children, primary = false }) => href ? <a classNam
 export function About() {
   return <Section id="about" eyebrow="A LITTLE INTRODUCTION" title="About me" className="section-about">
     <div className="about-grid"><div className="about-art"><div className="about-orbit"/><div className="about-icon"><GraduationCap size={76}/></div><span className="art-label">LEARN · BUILD · GROW</span></div>
-      <div className="about-copy"><p className="lead-copy">Full Stack Developer focused on building practical web applications.</p><p>I'm Deepika, a Computer Science and Engineering (Data Science) student pursuing my B.E. at AMC Engineering College, Bengaluru.  I develop responsive web applications using React.js and build backend solutions with Node.js, Express.js and PostgreSQL. Through hands-on projects, I have worked on API integration,database management and full-stack application development. I'm passionate about problem-solving and continuously improving my software development skills.</p>
+      <div className="about-copy"><p className="lead-copy">Full Stack Developer</p><p>I'm Deepika, a Computer Science and Engineering (Data Science) student pursuing my B.E. at AMC Engineering College, Bengaluru.  I develop responsive web applications using React.js and build backend solutions with Node.js, Express.js and PostgreSQL. Through hands-on projects, I have worked on API integration,database management and full-stack application development. I'm passionate about problem-solving and continuously improving my software development skills.</p>
         <div className="about-facts"><span><GraduationCap/> AMC Engineering College</span><span><MapPin/> Bengaluru, India</span><span><Sparkles/> Current CGPA: 9.1 </span></div>
         <TagList items={['Full-stack development', 'Frontend development', 'Backend development', 'Problem-solving']}/>
       </div></div>
@@ -34,7 +34,7 @@ export function About() {
 const skillGroups = [
   { name: 'Frontend', items: ['HTML', 'CSS', 'JavaScript', 'React.js', 'Tailwind CSS'] },
   { name: 'Backend', items: ['Node.js', 'Express.js', 'REST APIs'] },
-  { name: 'Database', items: ['PostgreSQL', 'SQL'] },
+  { name: 'Database', items: ['PostgreSQL', 'Neon'] },
   { name: 'Programming', items: ['Java', 'Python', 'C'] },
   { name: 'Tools', items: ['Git', 'GitHub', 'VS Code', 'Postman', 'Vercel'] }
 ];
