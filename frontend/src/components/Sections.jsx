@@ -76,8 +76,8 @@ export function Journey() {
       <p>AMC Engineering College · Bengaluru</p>
       <strong>CGPA 9.1 · Expected graduation 2029</strong>
     </div>
-  </div><br>
-</br>
+  </div>
+      
   <div className="education-card">
     <GraduationCap size={34}/>
     <div>
