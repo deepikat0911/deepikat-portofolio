@@ -1536,16 +1536,21 @@ h1,h2,h3,h4 {
   }
 
   .chip-code {
-    left: 0;
-  }
+  left: 0;
+  top: 13%;
+  transform: translateX(-10%);
+}
 
-  .chip-react {
-    right: 0;
-  }
+.chip-react {
+  right: 0;
+  top: 48%;
+  transform: translateX(10%);
+}
 
-  .chip-idea {
-    right: 0;
-  }
+.chip-idea {
+  right: 2%;
+  bottom: 8%;
+}
 
   .scroll-cue {
     margin-top: 25px;
