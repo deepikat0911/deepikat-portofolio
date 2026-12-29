@@ -280,26 +280,74 @@ h1,h2,h3,h4 {
   background: #00cfff36;
 }
 
-/* HERO TWO COLUMN LAYOUT */
+
+/* HERO */
+
+.hero-section {
+  position: relative;
+  min-height: 690px;
+  padding: 142px 5vw 54px;
+  overflow: hidden;
+  border-bottom: 1px solid var(--line);
+  background:
+    radial-gradient(ellipse at 65% 55%,#0a3c70aa,transparent 40%),
+    linear-gradient(115deg,#050d20 10%,#071a38 55%,#06132d);
+}
+
+.hero-grid-bg {
+  position: absolute;
+  inset: 0;
+  opacity: .32;
+  background-image:
+    linear-gradient(#1e8ad51a 1px,transparent 1px),
+    linear-gradient(90deg,#1e8ad51a 1px,transparent 1px);
+  background-size: 52px 52px;
+  mask-image: linear-gradient(to bottom,black,transparent);
+}
+
+.hero-glow {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(90px);
+  pointer-events: none;
+}
+
+.glow-one {
+  width: 300px;
+  height: 300px;
+  left: -120px;
+  top: 160px;
+  background: #087bff55;
+}
+
+.glow-two {
+  width: 360px;
+  height: 260px;
+  right: -130px;
+  bottom: 20px;
+  background: #00cfff36;
+}
+
+/* TWO COLUMN ALIGNMENT */
 
 .hero-layout {
   position: relative;
   z-index: 1;
   width: 100%;
-  max-width: 1200px;
+  max-width: 1240px;
   min-height: 510px;
   margin: 0 auto;
   display: grid;
-  grid-template-columns: 1.05fr .95fr;
+  grid-template-columns: 1fr 1fr;
   align-items: center;
-  gap: 35px;
+  gap: 45px;
 }
 
 .hero-copy {
   position: relative;
   z-index: 2;
   width: 100%;
-  max-width: 570px;
+  max-width: 550px;
   justify-self: start;
   text-align: left;
 }
@@ -359,10 +407,10 @@ h1,h2,h3,h4 {
 }
 
 .hero-tagline {
+  max-width: 530px;
   color: #b9cfe5;
   font-size: 15px;
   line-height: 1.8;
-  max-width: 540px;
 }
 
 .hero-tagline span {
@@ -424,6 +472,143 @@ h1,h2,h3,h4 {
   color: white;
   box-shadow: 0 0 20px #00cfff88;
 }
+
+/* PROFILE PHOTO */
+
+.hero-visual {
+  width: 100%;
+  height: 480px;
+  position: relative;
+  display: grid;
+  place-items: center;
+  justify-self: end;
+  perspective: 1000px;
+  overflow: visible;
+  isolation: isolate;
+}
+
+.portrait-stage {
+  position: relative;
+  z-index: 2;
+  width: 280px;
+  height: 350px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  border-radius: 48% 48% 22% 22%;
+  padding: 12px 12px 0;
+  background: linear-gradient(145deg,#174b83,#08152e 70%);
+  border: 1px solid #39cfffaa;
+  box-shadow: 0 0 50px #008dff48,inset 0 0 30px #4fdfff22;
+  transform: rotateY(-7deg) rotateX(3deg);
+  transform-style: preserve-3d;
+}
+
+.portrait-stage img {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 46% 46% 18% 18%;
+  mask-image: linear-gradient(black 82%,transparent);
+}
+
+.portrait-halo {
+  position: absolute;
+  inset: -15px;
+  border-radius: 50%;
+  border: 1px solid #21d7ff88;
+  box-shadow: 0 0 35px #00cfff3d;
+}
+
+.orbit {
+  position: absolute;
+  z-index: 1;
+  width: 420px;
+  height: 160px;
+  border: 2px solid transparent;
+  border-top-color: #29dfff;
+  border-bottom-color: #8c6dff;
+  border-radius: 50%;
+  filter: drop-shadow(0 0 9px #00cfff);
+  transform: rotate(-19deg);
+}
+
+.orbit-b {
+  width: 470px;
+  height: 210px;
+  transform: rotate(28deg);
+  border-top-color: #816dff;
+  border-bottom-color: #1a9eff;
+  opacity: .65;
+}
+
+/* FLOATING LABELS */
+
+.float-chip {
+  position: absolute;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 13px 15px;
+  border: 1px solid #3ccfff99;
+  border-radius: 16px;
+  background: linear-gradient(135deg,#102d56ef,#07152eef);
+  color: #e7faff;
+  box-shadow: 0 12px 35px #0008,0 0 22px #00bfff2b;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.float-chip svg,
+.chip-react span {
+  color: var(--cyan);
+}
+
+.chip-code {
+  left: -4%;
+  top: 12%;
+}
+
+.chip-react {
+  right: -3%;
+  top: 35%;
+}
+
+.chip-react span {
+  font-size: 22px;
+}
+
+.chip-idea {
+  right: -2%;
+  bottom: 7%;
+  display: block;
+  line-height: 1.4;
+  color: #b9c5ff;
+  font-family: var(--font-display);
+  font-size: 18px;
+}
+
+/* SCROLL */
+
+.scroll-cue {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 28px;
+  color: #76a8d1;
+}
+
+.scroll-cue span {
+  color: var(--cyan);
+  font-size: 17px;
+}
+
 
 /* PROFILE PHOTO */
 
