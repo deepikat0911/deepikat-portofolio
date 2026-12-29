@@ -46,7 +46,7 @@ export default function Hero() {
 
           <h1>Deepika <span>T</span><i>✦</i></h1>
 
-          <h1><em>Full Stack Developer</em></h1>
+          <h2><em>Full Stack Developer</em></h2>
 
           <p className="hero-tagline">
             Developing responsive web applications using modern frontend
