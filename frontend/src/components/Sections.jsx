@@ -66,8 +66,30 @@ export function Journey() {
   const milestones = [{ year: '2025', text: 'Started engineering' }, { year: '2026', text: 'Built full-stack development projects' }, { year: '2026', text: 'Completed CodeAlpha internship' }, { year: '2027', text: 'Focused on advanced development and placement preparation' }, { year: '2029', text: 'Expected graduation' }];
   return <>
     <Section id="experience" eyebrow="WHERE I'VE LEARNED" title="Experience" className="section-experience"><div className="experience-card"><div className="experience-icon"><Briefcase size={30}/></div><div><span className="project-index">COMPLETED INTERNSHIP</span><h3>Full Stack Developer Intern · CodeAlpha</h3><p>Worked on full-stack application development, frontend and backend integration, REST APIs, PostgreSQL, and deployment.</p><TagList items={['React', 'Node.js', 'Express.js', 'PostgreSQL', 'REST APIs']}/><div className="project-actions"><ExternalLink href={projects[0]?.live}>SyncSpace</ExternalLink><ExternalLink href={projects[1]?.live}>ConnectSphere</ExternalLink></div></div></div></Section>
-    <Section id="education" eyebrow="MY ACADEMIC PATH" title="Education"><div className="education-card"><GraduationCap size={34}/><div><h3>B.E. Computer Science and Engineering (Data Science)</h3><p>AMC Engineering College · Bengaluru</p><strong>CGPA 9.1 · Expected graduation 2029</strong></div></div></Section>
-    <Section id="achievements" eyebrow="MILESTONES & MOMENTUM" title="My journey" className="section-journey"><div className="journey-layout"><div className="timeline">{milestones.map((item, i) => <motion.div className="timeline-item" key={`${item.year}-${i}`} initial={{ opacity: 0, x: -15 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ delay: i*.08 }}><span className="timeline-dot"/><strong>{item.year}</strong><p>{item.text}</p></motion.div>)}</div><div className="rocket-art"><Rocket size={100}/><span>KEEP<br/>MOVING<br/>FORWARD</span></div></div>
+
+    <Section id="education" eyebrow="MY ACADEMIC PATH" title="Education">
+
+  <div className="education-card">
+    <GraduationCap size={34}/>
+    <div>
+      <h3>B.E. Computer Science and Engineering (Data Science)</h3>
+      <p>AMC Engineering College · Bengaluru</p>
+      <strong>CGPA 9.1 · Expected graduation 2029</strong>
+    </div>
+  </div>
+
+  <div className="education-card">
+    <GraduationCap size={34}/>
+    <div>
+      <h3>Pre-University Course (PUC) · Science</h3>
+      <p>Loyola Composite PU College · Bengaluru</p>
+      <strong>92.8% · Completed 2025</strong>
+    </div>
+  </div>
+
+   </Section>
+
+      <Section id="achievements" eyebrow="MILESTONES & MOMENTUM" title="My journey" className="section-journey"><div className="journey-layout"><div className="timeline">{milestones.map((item, i) => <motion.div className="timeline-item" key={`${item.year}-${i}`} initial={{ opacity: 0, x: -15 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ delay: i*.08 }}><span className="timeline-dot"/><strong>{item.year}</strong><p>{item.text}</p></motion.div>)}</div><div className="rocket-art"><Rocket size={100}/><span>KEEP<br/>MOVING<br/>FORWARD</span></div></div>
       <div className="stats-grid">{[{icon:Trophy,value:'9.1',label:'CGPA'},{icon:Code2,value:'3',label:'Featured projects'},{icon:Briefcase,value:'1',label:'Internship'},{icon:Award,value:'5+',label:'HackerRank certificates'}].map(({icon:Icon,value,label},i)=><motion.div className="stat-card" key={label} whileHover={{ y:-8, rotateX:6, rotateY:-5 }} transition={{ type:'spring', stiffness:240 }}><Icon/><strong>{value}</strong><span>{label}</span></motion.div>)}</div>
     </Section>
   </>;
