@@ -74,7 +74,7 @@ export function Journey() {
     <div>
       <h3>B.E. Computer Science and Engineering (Data Science)</h3>
       <p>AMC Engineering College · Bengaluru</p>
-      <strong>CGPA 9.1 · Expected graduation 2029</strong>
+      <strong>CGPA 9.1      · Expected graduation 2029</strong>
     </div>
   </div>
       
@@ -83,7 +83,7 @@ export function Journey() {
     <div>
       <h3>Pre-University (PUC) · PCMC</h3>
       <p>Loyola Composite PU College · Bengaluru</p>
-      <strong>92.8% · 2023 - 2025</strong>
+      <strong>92.8%      · 2023 - 2025</strong>
     </div>
   </div>
 
